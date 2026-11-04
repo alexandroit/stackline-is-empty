@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/is-empty/)** | **[npm](https://www.npmjs.com/package/@stackline/is-empty)** | **[Issues](https://github.com/alexandroit/stackline-is-empty/issues)** | **[Repository](https://github.com/alexandroit/stackline-is-empty)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/is-empty@1.0.2` |
+| Package | `@stackline/is-empty@1.0.3` |
 | API target | `is-empty@1.2.0` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
